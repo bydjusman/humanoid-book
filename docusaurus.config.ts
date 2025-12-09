@@ -9,7 +9,7 @@ const config: Config = {
 
   // --- REQUIRED FIX ---
   url: 'https://bydjusman.github.io',
-  baseUrl: '/humanoid-book/',
+  baseUrl: '/',
   // ---------------------
 
   trailingSlash: false,
