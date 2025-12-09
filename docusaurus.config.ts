@@ -7,25 +7,17 @@ const config: Config = {
   tagline: 'Learn AI-Native Software Engineering for Humanoid Robots',
   favicon: 'img/favicon.ico',
 
-  // Set the production url of your site here
-  url: 'https://rooh-u-din.github.io',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
+  // --- REQUIRED FIX ---
+  url: 'https://bydjusman.github.io',
   baseUrl: '/humanoid-book/',
+  // ---------------------
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'Rooh-U-Din', // Usually your GitHub org/user name.
-  projectName: 'humanoid-book', // Usually your repo name.
   trailingSlash: false,
   deploymentBranch: 'gh-pages',
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'en',
     locales: ['en'],
@@ -41,12 +33,8 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/Rooh-U-Din/humanoid-book/tree/main/',
         },
-        blog: false, // Disable blog for this project
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -57,7 +45,6 @@ const config: Config = {
   themes: ['@docusaurus/theme-mermaid'],
 
   themeConfig: {
-    // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
     navbar: {
       title: 'Physical AI & Humanoid Robotics',
@@ -71,11 +58,6 @@ const config: Config = {
           sidebarId: 'tutorialSidebar',
           position: 'left',
           label: 'Course',
-        },
-        {
-          href: 'https://github.com/Rooh-U-Din/humanoid-book',
-          label: 'GitHub',
-          position: 'right',
         },
       ],
     },
@@ -93,12 +75,7 @@ const config: Config = {
         },
         {
           title: 'Resources',
-          items: [
-            {
-              label: 'GitHub',
-              href: 'https://github.com/Rooh-U-Din/humanoid-book',
-            },
-          ],
+          items: [],
         },
       ],
       copyright: `Copyright © ${new Date().getFullYear()} Physical AI & Humanoid Robotics Book Project. Built with Docusaurus.`,
